@@ -4235,6 +4235,13 @@
     "repo": "lampermy/obsidian-keyboard-garden"
   },
   {
+    "id": "keyboard-garden-v2",
+    "name": "Keyboard Garden V2",
+    "author": "Lamper",
+    "description": "V2: Seasonal keycap themes, weather effects, and time-based statistics. Watch your keyboard bloom through the seasons!",
+    "repo": "lampermy/obsidian-keyboard-garden"
+  },
+  {
     "id": "obsidian-plugin-update-tracker",
     "name": "Plugin Update Tracker",
     "author": "Steven Swartz",
